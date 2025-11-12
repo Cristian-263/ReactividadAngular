@@ -1,0 +1,34 @@
+.dato-computado {
+  background-color: #e3f2fd;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #bbdefb;
+  font-family: sans-serif;
+}
+
+.lista-posts {
+  padding: 0;
+  list-style-type: none;
+}
+
+.post-item {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  margin-bottom: 10px;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.05);
+}
+
+.post-title {
+  color: #2c3e50;
+  font-size: 1.1rem;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.post-body {
+  color: #666;
+  font-size: 0.9rem;
+}

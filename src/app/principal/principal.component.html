@@ -1,0 +1,24 @@
+<div class="contenedor-principal">
+  <h1>Panel Principal</h1>
+  <p style="text-align: center; color: #666;">
+    Demostración de Reactividad en Angular 18
+  </p>
+
+  <hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee;">
+
+  <div class="seccion-demo seccion-hijo">
+    <h3>Opción A: Componente como Hijo</h3>
+    <p>Aquí el componente secundario se carga directamente dentro del padre.</p>
+    
+    <app-secundario></app-secundario>
+  </div>
+
+  <div class="seccion-demo seccion-navegacion">
+    <h3>Opción B: Componente por Navegación</h3>
+    <p>Aquí navegamos a una ruta distinta donde solo vive el hijo.</p>
+    
+    <button routerLink="/navegacion-hijo" class="btn-navegacion">
+      Ir a Componente Secundario (Ruta)
+    </button>
+  </div>
+</div>
