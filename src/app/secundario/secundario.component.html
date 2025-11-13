@@ -1,6 +1,6 @@
 <h2>Listado de Publicaciones (Hijo)</h2>
 
-<div class="dato-computado">
+<div>
   <strong>Dato Computado (Reactividad derivada):</strong> 
   <br>
   Suma de caracteres en los títulos: {{ totalCaracteres() }}
@@ -10,12 +10,12 @@
   <p>Cargando datos de la API...</p>
 } @else {
   
-  <ul class="lista-posts">
+  <ul>
     @for (post of posts(); track post.id) {
-      <li class="post-item">
+      <li>
         <strong class="post-title">{{ post.title }}</strong>
         <br>
-        <span class="post-body">{{ post.body }}</span>
+        <span>{{ post.body }}</span>
       </li>
     }
   </ul>
